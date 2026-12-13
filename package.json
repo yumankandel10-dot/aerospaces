@@ -1,0 +1,27 @@
+{
+  "name": "aerovision",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AeroVision — Interactive AR Drone Explorer (Phase 1 Frontend Foundation)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "export:glb": "node scripts/exportQuadcopterGlb.mjs"
+  },
+  "dependencies": {
+    "@google/model-viewer": "^4.4.0",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0",
+    "three": "^0.183.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  }
+}
